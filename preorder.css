@@ -1,0 +1,72 @@
+.preorder { max-width: 82rem; margin: 0 auto; padding: clamp(1rem, 3vw, 2rem) var(--gutter) var(--section); }
+.preorder > * { max-width: 44rem; }
+.po-steps { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin: 0 0 2rem; padding: 0 0 1rem; border-bottom: 1px solid rgba(21,19,14,0.18); font-family: var(--text); font-size: 0.95rem; color: var(--ink-soft, #5a554a); }
+.po-step-tab span { display: inline-flex; width: 1.6rem; height: 1.6rem; align-items: center; justify-content: center; margin-right: 0.35rem; border: 1px solid currentColor; border-radius: 50%; font-size: 0.85rem; }
+.po-step-tab.is-current { color: var(--accent); font-weight: 700; }
+.po-step-tab.is-current span { background: var(--accent); color: var(--cream); border-color: var(--accent); }
+.po-step-tab.is-done span { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+.po-panel h2 { margin: 0 0 0.6rem; font-size: clamp(1.7rem, 1.4rem + 1vw, 2.3rem); }
+.po-panel h2:focus { outline: none; }
+.po-sub { margin: 0 0 1.5rem; }
+.po-options { border: 0; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.85rem; }
+.po-legend { padding: 0; margin: 0 0 0.9rem; }
+.po-card { position: relative; display: flex; gap: 0.9rem; align-items: flex-start; padding: 1rem 1.15rem; border: 2px solid rgba(21,19,14,0.25); border-radius: 6px; cursor: pointer; background: rgba(255,255,255,0.35); }
+.po-card:hover { border-color: var(--accent); }
+.po-card input { margin-top: 0.3rem; accent-color: var(--accent); width: 1.15rem; height: 1.15rem; flex: none; }
+.po-card:has(input:checked) { border-color: var(--accent); background: rgba(107,31,42,0.07); }
+.po-card:has(input:focus-visible) { outline: 3px solid var(--gilt); outline-offset: 2px; }
+.po-card:has(input:disabled) { opacity: 0.55; cursor: not-allowed; }
+.po-card-body { display: grid; gap: 0.25rem; flex: 1; }
+.po-card-top { display: flex; justify-content: space-between; gap: 1rem; font-size: 1.15rem; }
+.po-name { font-family: var(--serif); font-size: 1.3rem; }
+.po-price { font-weight: 700; font-family: var(--text); }
+.po-desc { font-size: 0.97rem; color: var(--ink-soft, #4a463c); }
+.po-badge { display: inline-block; margin-left: 0.4rem; padding: 0.1em 0.6em; border-radius: 999px; background: var(--accent); color: var(--cream); font-family: var(--text); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; vertical-align: middle; }
+.po-facts { margin: 0 0 1.5rem; padding: 0; border-top: 1px solid rgba(21,19,14,0.18); }
+.po-facts > div { display: grid; grid-template-columns: 10.5rem 1fr; gap: 1rem; padding: 0.7rem 0; border-bottom: 1px solid rgba(21,19,14,0.18); }
+.po-facts dt { font-weight: 700; }
+.po-facts dd { margin: 0; }
+.po-selection { margin: 0 0 1.25rem; padding: 1rem 1.15rem; border: 2px solid var(--ink); border-radius: 6px; background: rgba(255,255,255,0.45); }
+.po-selection-label { margin: 0 0 0.4rem; font-family: var(--serif-sc, serif); letter-spacing: 0.06em; color: var(--accent); }
+.po-line { display: flex; justify-content: space-between; gap: 1rem; font-size: 1.1rem; }
+.po-link { margin-top: 0.6rem; padding: 0; background: none; border: 0; color: var(--accent); text-decoration: underline; font: inherit; cursor: pointer; }
+.po-upsell { margin: 0 0 1.25rem; padding: 1rem 1.15rem; border: 2px dashed var(--accent); border-radius: 6px; }
+.po-upsell p { margin: 0 0 0.75rem; }
+.po-small { margin-top: 1rem; font-size: 0.9rem; color: var(--ink-soft, #5a554a); }
+.po-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+[hidden] { display: none !important; }
+@media (max-width: 560px) { .po-facts > div { grid-template-columns: 1fr; gap: 0.15rem; } .po-card-top { flex-direction: column; gap: 0.2rem; } }
+
+/* Dark card over the wet street (mockup) */
+.po-dark .preorder { padding: 0; max-width: none; }
+.po-dark .preorder > * { max-width: none; }
+.po-feature { padding-top: clamp(2rem, 6vw, 5rem); padding-bottom: clamp(2rem, 6vw, 5rem); }
+.po-hero { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
+.po-cover { width: 100%; height: auto; aspect-ratio: 2 / 3; box-shadow: 0 14px 40px rgba(0,0,0,0.65); }
+.po-main h1 { margin: 0 0 0.5rem; font-size: clamp(2.2rem, 1.6rem + 3vw, 3.8rem); color: var(--cream); }
+.po-main h1 em { color: var(--gilt); }
+.po-lede { margin: 0 0 1.5rem; font-size: 1.1rem; }
+.po-dark .po-steps { border-bottom-color: rgba(255,241,211,0.2); color: rgba(255,241,211,0.7); margin-bottom: 1.5rem; }
+.po-dark .po-step-tab.is-current { color: var(--gilt); }
+.po-dark .po-step-tab.is-current span { background: var(--gilt); color: #15130e; border-color: var(--gilt); }
+.po-dark .po-step-tab.is-done span { background: var(--cream); color: #15130e; border-color: var(--cream); }
+.po-dark .po-panel h2 { color: var(--cream); font-size: clamp(1.4rem, 1.2rem + 1vw, 1.9rem); }
+.po-dark .po-card { border-color: rgba(255,241,211,0.28); background: rgba(255,241,211,0.04); }
+.po-dark .po-card:hover { border-color: var(--gilt); }
+.po-dark .po-card:has(input:checked) { border-color: var(--gilt); background: rgba(222,186,96,0.1); }
+.po-dark .po-card input { accent-color: var(--gilt); }
+.po-dark .po-name, .po-dark .po-price { color: var(--cream); }
+.po-dark .po-desc { color: rgba(255,241,211,0.75); }
+.po-dark .po-badge { background: var(--gilt); color: #15130e; }
+.po-dark .po-facts, .po-dark .po-facts > div { border-color: rgba(255,241,211,0.18); }
+.po-dark .po-selection { border-color: rgba(255,241,211,0.5); background: rgba(255,241,211,0.05); }
+.po-dark .po-selection-label { color: var(--gilt); }
+.po-dark .po-link { color: var(--gilt); }
+.po-dark .po-upsell { border-color: var(--gilt); }
+.po-dark .po-small { color: rgba(255,241,211,0.72); }
+.po-dark .po-panel .btn { background: var(--gilt); color: #15130e; border-color: var(--gilt); font-weight: 700; }
+.po-dark .po-panel .btn:hover, .po-dark .po-panel .btn:focus-visible { background: transparent; color: var(--gilt); }
+.po-dark .po-panel .btn-quiet { background: transparent; color: var(--gilt); }
+.po-dark .po-panel .btn-quiet:hover { background: var(--gilt); color: #15130e; }
+@media (max-width: 700px) { .po-hero { grid-template-columns: 1fr; } .po-cover { width: 45%; max-width: 12rem; } }
+.po-dark .po-card-wrap { background: rgba(0,0,0,0.9); }
