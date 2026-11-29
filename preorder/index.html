@@ -23,11 +23,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&family=Libre+Franklin:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../books/rideshare/rideshare.css">
   <link rel="stylesheet" href="preorder.css">
   <script src="../site.js"></script>
   <script src="preorder.js" defer></script>
 </head>
-<body>
+<body class="rs po-dark">
   <a class="skip" href="#main">Skip to main content</a>
 
   <header class="site-header">
@@ -47,11 +48,13 @@
   </header>
 
   <main id="main">
-    <section class="page-intro">
-      <h1>Preorder <em>RIDESHARE</em>.</h1>
-      <p class="lede">The first book from Bipedal Press, by David Ridd. The hardback ships January 26, 2027.</p>
-    </section>
-
+    <section class="rs-feature po-feature">
+      <div class="rs-panel po-card-wrap">
+        <div class="po-hero">
+          <img class="po-cover" src="../books/rideshare/rideshare-cover-flat-480.webp" srcset="../books/rideshare/rideshare-cover-flat-480.webp 480w, ../books/rideshare/rideshare-cover-flat-800.webp 800w" sizes="(max-width: 700px) 45vw, 280px" alt="The cover of RIDESHARE: A Prelude by David Ridd." width="480" height="720">
+          <div class="po-main">
+            <h1>Preorder <em>RIDESHARE</em>.</h1>
+            <p class="po-lede">The first book from Bipedal Press, by David Ridd. The hardback ships January 26, 2027.</p>
     <section class="preorder" id="preorder-app" aria-label="Preorder RIDESHARE">
       <ol class="po-steps" aria-label="Preorder steps">
         <li class="po-step-tab is-current" data-tab="1"><span>1</span> Reserve your copy</li>
@@ -120,6 +123,10 @@
           </ul>
         </div>
       </noscript>
+    </section>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
