@@ -774,3 +774,9 @@ html.js .reveal-group.in > .craft:hover { transition-delay: 0s; }
 .privacy.thanks a.btn:hover { background: var(--cream); color: var(--accent); }
 .privacy.thanks a.btn-quiet { color: var(--accent); background: transparent; }
 .privacy.thanks a.btn-quiet:hover { background: var(--accent); color: var(--cream); }
+
+/* Site-wide preorder banner */
+.preorder-bar { background: var(--night); color: var(--cream); text-align: center; padding: 0.6rem var(--gutter); font-size: 0.95rem; border-bottom: 1px solid rgba(222,186,96,0.35); }
+.preorder-bar p { margin: 0 auto; max-width: 70rem; }
+.preorder-bar a { color: var(--gilt); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.preorder-bar a:hover, .preorder-bar a:focus-visible { color: var(--cream); }
