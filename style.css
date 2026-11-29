@@ -767,3 +767,10 @@ html.js .reveal-group.in > .craft:hover { transition-delay: 0s; }
   .site-header nav > a:first-child { display: inline; }
   .site-header nav > a:nth-child(3) { display: none; }
 }
+
+/* Thank-you page */
+.thanks .actions { margin-top: 1.75rem; }
+.privacy.thanks a.btn { color: var(--cream); text-decoration: none; border-bottom: 2px solid var(--accent); }
+.privacy.thanks a.btn:hover { background: var(--cream); color: var(--accent); }
+.privacy.thanks a.btn-quiet { color: var(--accent); background: transparent; }
+.privacy.thanks a.btn-quiet:hover { background: var(--accent); color: var(--cream); }
