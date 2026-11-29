@@ -70,3 +70,10 @@
 .po-dark .po-panel .btn-quiet:hover { background: var(--gilt); color: #15130e; }
 @media (max-width: 700px) { .po-hero { grid-template-columns: 1fr; } .po-cover { width: 45%; max-width: 12rem; } }
 .po-dark .po-card-wrap { background: rgba(0,0,0,0.9); }
+
+.po-learn { margin: -0.9rem 0 1.5rem; }
+.po-learn a { color: var(--gilt); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.po-learn a:hover, .po-learn a:focus-visible { color: var(--cream); }
+
+.po-hook { margin: 0 0 0.9rem; font-size: 1.12rem; line-height: 1.6; }
+.po-hook strong { color: var(--gilt); }
