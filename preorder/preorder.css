@@ -77,3 +77,13 @@
 
 .po-hook { margin: 0 0 0.9rem; font-size: 1.12rem; line-height: 1.6; }
 .po-hook strong { color: var(--gilt); }
+
+/* Sale pricing */
+.po-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.po-was { font-weight: 400; opacity: 0.65; margin-right: 0.35em; text-decoration-thickness: 2px; }
+.po-card .po-price { white-space: nowrap; }
+.po-save { color: var(--gilt); font-weight: 700; }
+.po-sale { margin: 0 0 0.9rem; padding: 0.55rem 0.9rem; display: inline-block; border: 1px solid var(--gilt); border-radius: 999px; background: rgba(222,186,96,0.12); font-size: 0.98rem; }
+.po-sale strong { color: var(--gilt); }
+.po-line .po-was { font-size: 0.95em; }
+.po-small a { color: var(--gilt); }

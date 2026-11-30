@@ -28,7 +28,11 @@
     var r = selected();
     var price = Number(r.getAttribute('data-price'));
     app.querySelector('[data-sel-name]').textContent = r.getAttribute('data-name');
-    app.querySelector('[data-sel-price]').textContent = isNaN(price) || !r.getAttribute('data-price') ? 'Price in checkout' : money(price);
+    var selPrice = app.querySelector('[data-sel-price]');
+    selPrice.textContent = '';
+    var was = Number(r.getAttribute('data-was'));
+    if (was) { var st = document.createElement('s'); st.className = 'po-was'; st.textContent = money(was); selPrice.appendChild(st); selPrice.appendChild(document.createTextNode(' ')); }
+    selPrice.appendChild(document.createTextNode(isNaN(price) || !r.getAttribute('data-price') ? 'Price in checkout' : money(price)));
     var kind = r.getAttribute('data-ebook');
     app.querySelector('[data-row-ebook]').hidden = (kind === 'no');
     app.querySelector('[data-delivery]').textContent = kind === 'only'

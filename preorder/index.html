@@ -56,6 +56,7 @@
             <h1>Preorder <em>RIDESHARE</em>.</h1>
             <p class="po-hook"><strong>No one expects the bomb to drop.</strong> A firing-squad execution of seventeen soldiers puts rideshare driver Victor Hartwell&rsquo;s hometown of Foster on the national stage, and makes traffic hell.</p>
             <p class="po-lede">The first book from Bipedal Press, by David Ridd. The hardback ships January 26, 2027.</p>
+            <p class="po-sale"><strong>Preorder pricing.</strong> Every edition is discounted from its regular price.</p>
             <p class="po-learn"><a href="../books/rideshare/">Learn more about RIDESHARE</a></p>
     <section class="preorder" id="preorder-app" aria-label="Preorder RIDESHARE">
       <ol class="po-steps" aria-label="Preorder steps">
@@ -69,24 +70,24 @@
         <fieldset class="po-options">
           <legend class="po-legend">Pick the edition you want. You can change your mind on the next step.</legend>
           <label class="po-card">
-            <input type="radio" name="edition" value="hardback" data-link="https://buy.stripe.com/bJe5kE1py0FS3j1eQD9AA01" data-price="24.99" data-name="RIDESHARE: A Prelude, hardback" data-ebook="no" checked>
+            <input type="radio" name="edition" value="hardback" data-link="https://buy.stripe.com/bJe5kE1py0FS3j1eQD9AA01" data-price="24.99" data-was="27.99" data-name="RIDESHARE: A Prelude, hardback" data-ebook="no" checked>
             <span class="po-card-body">
-              <span class="po-card-top"><span class="po-name">Hardback</span><span class="po-price">$24.99</span></span>
-              <span class="po-desc">The first edition hardback of <em>RIDESHARE: A Prelude</em>. Ships January 26, 2027.</span>
+              <span class="po-card-top"><span class="po-name">Hardback</span><span class="po-price"><s class="po-was"><span class="po-sr">Regular price </span>$27.99</s> <span class="po-now"><span class="po-sr">Preorder price </span>$24.99</span></span></span>
+              <span class="po-desc">The first edition hardback of <em>RIDESHARE: A Prelude</em>. Ships January 26, 2027. <strong class="po-save">Save $3.</strong></span>
             </span>
           </label>
           <label class="po-card">
-            <input type="radio" name="edition" value="bundle" data-link="https://buy.stripe.com/00w00k9W4coAaLt0ZN9AA03" data-price="29.99" data-name="RIDESHARE: A Prelude, hardback + ebook" data-ebook="yes">
+            <input type="radio" name="edition" value="bundle" data-link="https://buy.stripe.com/00w00k9W4coAaLt0ZN9AA03" data-price="29.99" data-was="42.98" data-name="RIDESHARE: A Prelude, hardback + ebook" data-ebook="yes">
             <span class="po-card-body">
-              <span class="po-card-top"><span class="po-name">Hardback + ebook <span class="po-badge">Best value</span></span><span class="po-price">$29.99</span></span>
-              <span class="po-desc">The hardback, plus the ebook emailed to you on release day.</span>
+              <span class="po-card-top"><span class="po-name">Hardback + ebook <span class="po-badge">Best value</span></span><span class="po-price"><s class="po-was"><span class="po-sr">Regular price </span>$42.98</s> <span class="po-now"><span class="po-sr">Preorder price </span>$29.99</span></span></span>
+              <span class="po-desc">The hardback, plus the ebook emailed to you on release day. A $42.98 value. <strong class="po-save">Save $12.99.</strong></span>
             </span>
           </label>
           <label class="po-card">
-            <input type="radio" name="edition" value="ebook" data-link="https://buy.stripe.com/6oUcN6b080FSf1JgYL9AA04" data-price="11.99" data-name="RIDESHARE: A Prelude, ebook" data-ebook="only">
+            <input type="radio" name="edition" value="ebook" data-link="https://buy.stripe.com/6oUcN6b080FSf1JgYL9AA04" data-price="11.99" data-was="14.99" data-name="RIDESHARE: A Prelude, ebook" data-ebook="only">
             <span class="po-card-body">
-              <span class="po-card-top"><span class="po-name">Ebook</span><span class="po-price">$11.99</span></span>
-              <span class="po-desc">Emailed to you on release day. No shipping.</span>
+              <span class="po-card-top"><span class="po-name">Ebook</span><span class="po-price"><s class="po-was"><span class="po-sr">Regular price </span>$14.99</s> <span class="po-now"><span class="po-sr">Preorder price </span>$11.99</span></span></span>
+              <span class="po-desc">Emailed to you on release day. No shipping. <strong class="po-save">Save $3.</strong></span>
             </span>
           </label>
         </fieldset>
@@ -107,11 +108,11 @@
           <button type="button" class="po-link" data-back>Change your copy</button>
         </div>
         <div class="po-upsell" data-upsell hidden>
-          <p><strong>Add the ebook for <span data-upsell-diff></span> more.</strong> Get the book in your hands and on your phone, with the ebook emailed on release day.</p>
+          <p><strong>Add the ebook for <span data-upsell-diff></span> more.</strong> On its own the ebook is $11.99. Get the book in your hands and on your phone, with the ebook emailed on release day.</p>
           <button type="button" class="btn btn-quiet" data-add-ebook>Add the ebook</button>
         </div>
         <p class="actions"><button type="button" class="btn" data-checkout>Continue to secure checkout</button> <button type="button" class="btn btn-quiet" data-back>Back</button></p>
-        <p class="po-small">You can change the quantity in checkout. Payments are handled by Stripe.</p>
+        <p class="po-small">You can change the quantity in checkout. Payments are handled by Stripe. By continuing, you agree to our <a href="../terms/">terms of sale</a>, including the refund and shipping policies.</p>
       </div>
       <p class="po-status" role="status" aria-live="polite" data-status></p>
 
@@ -149,6 +150,7 @@
       <a href="../authors/">Authors</a>
       <a href="../contact/">Contact</a>
       <a href="../privacy/">Privacy</a>
+      <a href="../terms/">Terms</a>
     </nav>
     <p class="footer-contact">Press, events, and other questions: <a href="mailto:courtney@bipedalpress.com">courtney@bipedalpress.com</a></p>
     <p>&copy; 2026 Bipedal Press LLC &middot; Hickory, NC</p>
