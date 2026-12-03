@@ -800,3 +800,13 @@ html.js .reveal-group.in > .craft:hover { transition-delay: 0s; }
 }
 
 .books-price s { opacity: 0.7; }
+
+/* Submission backlog notice */
+.backlog-note { max-width: 48rem; margin: 1.5rem 0 0; padding: 1.1rem 1.3rem 1.2rem; background: var(--cream-deep); border-left: 4px solid var(--accent); border-radius: 0 6px 6px 0; font-size: 0.98rem; line-height: 1.6; color: var(--ink); }
+.backlog-note p { margin: 0 0 0.7em; }
+.backlog-note p:last-child { margin-bottom: 0; }
+.backlog-note strong { font-family: var(--serif); font-size: 1.12em; color: var(--accent); font-weight: 400; }
+.backlog-sign { font-family: var(--serif); font-size: 1.1rem; }
+.backlog-short { margin: 1rem 0 0; font-size: 0.95rem; color: var(--ink-soft); max-width: 34rem; }
+.backlog-short a { color: var(--accent); }
+.contact .backlog-note { margin: 0 0 1.25rem; }
